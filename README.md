@@ -13,9 +13,9 @@ I build software that organizations run every day: support desks, access control
 
 <br />
 
-<img src="https://img.shields.io/badge/العربية-Native-0f172a?style=for-the-badge" alt="Arabic" />
+<img src="https://img.shields.io/badge/Arabic-Native-0f172a?style=for-the-badge" alt="Arabic" />
 <img src="https://img.shields.io/badge/English-Professional-1d4ed8?style=for-the-badge" alt="English" />
-<img src="https://img.shields.io/badge/Türkçe-Professional-0f766e?style=for-the-badge" alt="Turkish" />
+<img src="https://img.shields.io/badge/Turkish-Professional-0f766e?style=for-the-badge" alt="Turkish" />
 
 </div>
 
