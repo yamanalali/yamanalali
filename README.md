@@ -2,14 +2,12 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1d4ed8&height=180&section=header&text=Yaman%20Alali&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=NGO%20and%20nonprofit%20systems&descAlignY=55&descSize=18" width="100%" alt="Yaman Alali, NGO software developer" />
 
-### 👋 أهلاً، أنا يمان
+### Hi, I'm Yaman
 
-**متخصص في أنظمة المنظمات الإنسانية وغير الربحية**  
-مبرمج ومطور أنظمة للمنظمات · NGO software developer
+**NGO and nonprofit software developer**  
+Humanitarian systems · grant workflows · Arabic and English
 
-أبني للمنظمات الإنسانية وغير الربحية أنظمة تشغيل يومية: مسارات العمل، الصلاحيات، التقارير العربية، والدعم الفني الداخلي.
-
-I design and build software for humanitarian organizations and NGOs: daily operations, access control, Arabic reports, and internal IT support.
+I design and build software for humanitarian organizations and NGOs: daily operations, access control, donor reporting, and internal IT support.
 
 📍 Gaziantep &nbsp;·&nbsp; 🔗 [LinkedIn](https://www.linkedin.com/in/yaman-alali) &nbsp;·&nbsp; 💻 [GitHub](https://github.com/yamanalali)
 
@@ -23,96 +21,88 @@ I design and build software for humanitarian organizations and NGOs: daily opera
 
 <br />
 
-## 🌍 للمنظمات التي تبحث عن مبرمج · For NGOs looking for a developer
+## For NGOs looking for a developer
 
-إذا كانت منظمتكم الإنسانية أو غير الربحية تبحث عن مبرمج يفهم شغل المنح والمسارات والتقارير، فهذا مجال عملي.
+If your humanitarian organization or nonprofit is looking for a programmer who understands grants, approvals, and reporting, that is the work I specialize in.
 
-المنظمة الإنسانية تحتاج نظاماً يعرف المنحة والبند والموافقة قبل الفاتورة، وتقريراً عربياً يخرج كما سيقرأه المانح، وصلاحيات واضحة لمن يرى ماذا. أبني هذا النوع من الأنظمة، بالعربية والإنكليزية، لفرق تعمل في سوريا وتركيا والمنطقة.
+An NGO needs a system that knows the grant, the budget line, and the approval before an invoice is paid. It needs a report a donor can read, and clear permissions for who can see what. I build that kind of software, in Arabic and English, for teams working in Syria, Turkey, and the region.
 
-Humanitarian organizations and nonprofits looking for a programmer usually need more than a generic business app. They need grant-aware workflows, approval trails, Arabic reporting, and tools the team will actually use. That is the work I specialize in.
+**What I build for NGOs and nonprofits**
 
-**ما أبنيه للمنظمات · What I build for NGOs and nonprofits**
+- Nonprofit operations systems
+- Procurement, approval, and payment workflows
+- Organization roles and access audit
+- Arabic and English reports for staff and donors
+- Internal IT support and device records
 
-- أنظمة تشغيل للمنظمات غير الربحية · nonprofit operations systems
-- مسارات المشتريات والموافقات والدفع · procurement, approval, and payment workflows
-- صلاحيات داخل المنظمة وسجل وصول · organization roles and access audit
-- تقارير عربية للفريق وللمانح · Arabic reports for staff and donors
-- دعم فني داخلي وأجهزة الفريق · internal IT support and device records
-
-## 🚀 الشغل · Work
+## Work
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🖥️ Sivandi</h3>
-      <p>نظام دعم فني لقسم تقنية المعلومات: طلبات، سجل أجهزة، وتحكم عن بعد بعد موافقة الموظف.</p>
-      <p>IT support: tickets, devices, and remote help after the employee agrees.</p>
+      <h3>Sivandi</h3>
+      <p>IT support for organization teams: tickets, device records, and remote help after the employee agrees.</p>
       <p>
         <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
         <img src="https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows&logoColor=white" alt="Windows" />
         <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
       </p>
-      <p>🔗 <a href="https://github.com/yamanalali/Sivandi">المستودع</a></p>
+      <p><a href="https://github.com/yamanalali/Sivandi">Repository</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>📑 TenderOne</h3>
-      <p>منصة عربية لتجهيز ملفات المناقصات وتحليل دفاتر الشروط.</p>
-      <p>Arabic platform for preparing tender files and reading the terms.</p>
+      <h3>TenderOne</h3>
+      <p>Platform for preparing tender files and reading the terms of reference.</p>
       <p>
         <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
       </p>
-      <p>🔗 <a href="https://github.com/yamanalali/TenderOne">المستودع</a> · 🌐 <a href="https://tender-one-gold.vercel.app">الموقع</a></p>
+      <p><a href="https://github.com/yamanalali/TenderOne">Repository</a> · <a href="https://tender-one-gold.vercel.app">Live site</a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>📒 Beacon</h3>
-      <p>مسك دفاتر للمشاريع الصغيرة، مع قراءة الفواتير وتقارير عربية.</p>
-      <p>Bookkeeping with invoice capture and Arabic reports.</p>
+      <h3>Beacon</h3>
+      <p>Bookkeeping with invoice capture and financial reports.</p>
       <p>
         <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
         <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
       </p>
-      <p>🔗 <a href="https://github.com/yamanalali/beacon">المستودع</a></p>
+      <p><a href="https://github.com/yamanalali/beacon">Repository</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>🔐 laravel-scoped-rbac</h3>
-      <p>حزمة Laravel للصلاحيات داخل المنظمة، مع نطاق بيانات وسجل وصول.</p>
+      <h3>laravel-scoped-rbac</h3>
       <p>Organization-scoped roles, data scopes, and access audit.</p>
       <p>
         <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
         <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
       </p>
-      <p>🔗 <a href="https://github.com/yamanalali/laravel-scoped-rbac">المستودع</a></p>
+      <p><a href="https://github.com/yamanalali/laravel-scoped-rbac">Repository</a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>💪 FitFut</h3>
-      <p>معاينة شكل الجسم من صورة واحدة، مع خطة تدريب وتغذية أسبوعية.</p>
+      <h3>FitFut</h3>
       <p>Body preview from one photo, plus a weekly training and nutrition plan.</p>
       <p>
         <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
       </p>
-      <p>🔗 <a href="https://github.com/yamanalali/fitness">المستودع</a></p>
+      <p><a href="https://github.com/yamanalali/fitness">Repository</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>🗺️ SyriaGeoMap</h3>
-      <p>ملفات الحدود الإدارية لسوريا، ومنها حلب.</p>
+      <h3>SyriaGeoMap</h3>
       <p>Administrative boundary files for Syria, including Aleppo.</p>
       <p>
         <img src="https://img.shields.io/badge/GeoJSON-2E7D32?style=flat-square" alt="GeoJSON" />
       </p>
-      <p>🔗 <a href="https://github.com/yamanalali/SyriaGeoMap">المستودع</a></p>
+      <p><a href="https://github.com/yamanalali/SyriaGeoMap">Repository</a></p>
     </td>
   </tr>
 </table>
 
-> 💡 Sivandi هو نظام الدعم الحالي. المصدر الأقدم لدعم سند موجود في [it-tools](https://github.com/yamanalali/it-tools).
+Sivandi is the current support system. The earlier support source is in [it-tools](https://github.com/yamanalali/it-tools).
 
-## 🛠️ الأدوات · Stack
+## Stack
 
 <div align="center">
 
@@ -130,7 +120,7 @@ Humanitarian organizations and nonprofits looking for a programmer usually need 
 
 </div>
 
-## 📊 الحساب · GitHub
+## GitHub
 
 <div align="center">
 
@@ -143,7 +133,7 @@ Humanitarian organizations and nonprofits looking for a programmer usually need 
 
 </div>
 
-## 📫 تواصل · Contact
+## Contact
 
 <div align="center">
 
