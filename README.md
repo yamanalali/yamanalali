@@ -1,13 +1,15 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1d4ed8&height=180&section=header&text=Yaman%20Alali&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20for%20organizations&descAlignY=55&descSize=18" width="100%" alt="Yaman Alali" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1d4ed8&height=180&section=header&text=Yaman%20Alali&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=NGO%20and%20nonprofit%20systems&descAlignY=55&descSize=18" width="100%" alt="Yaman Alali, NGO software developer" />
 
 ### 👋 أهلاً، أنا يمان
 
-**أبني أنظمة تشغّلها المنظمات يومياً**  
-دعم فني · صلاحيات · أنظمة عمل تبدأ بالعربية
+**متخصص في أنظمة المنظمات الإنسانية وغير الربحية**  
+مبرمج ومطور أنظمة للمنظمات · NGO software developer
 
-I build software that organizations run every day: support desks, access control, and Arabic-first business systems.
+أبني للمنظمات الإنسانية وغير الربحية أنظمة تشغيل يومية: مسارات العمل، الصلاحيات، التقارير العربية، والدعم الفني الداخلي.
+
+I design and build software for humanitarian organizations and NGOs: daily operations, access control, Arabic reports, and internal IT support.
 
 📍 Gaziantep &nbsp;·&nbsp; 🔗 [LinkedIn](https://www.linkedin.com/in/yaman-alali) &nbsp;·&nbsp; 💻 [GitHub](https://github.com/yamanalali)
 
@@ -20,6 +22,22 @@ I build software that organizations run every day: support desks, access control
 </div>
 
 <br />
+
+## 🌍 للمنظمات التي تبحث عن مبرمج · For NGOs looking for a developer
+
+إذا كانت منظمتكم الإنسانية أو غير الربحية تبحث عن مبرمج يفهم شغل المنح والمسارات والتقارير، فهذا مجال عملي.
+
+المنظمة الإنسانية تحتاج نظاماً يعرف المنحة والبند والموافقة قبل الفاتورة، وتقريراً عربياً يخرج كما سيقرأه المانح، وصلاحيات واضحة لمن يرى ماذا. أبني هذا النوع من الأنظمة، بالعربية والإنكليزية، لفرق تعمل في سوريا وتركيا والمنطقة.
+
+Humanitarian organizations and nonprofits looking for a programmer usually need more than a generic business app. They need grant-aware workflows, approval trails, Arabic reporting, and tools the team will actually use. That is the work I specialize in.
+
+**ما أبنيه للمنظمات · What I build for NGOs and nonprofits**
+
+- أنظمة تشغيل للمنظمات غير الربحية · nonprofit operations systems
+- مسارات المشتريات والموافقات والدفع · procurement, approval, and payment workflows
+- صلاحيات داخل المنظمة وسجل وصول · organization roles and access audit
+- تقارير عربية للفريق وللمانح · Arabic reports for staff and donors
+- دعم فني داخلي وأجهزة الفريق · internal IT support and device records
 
 ## 🚀 الشغل · Work
 
